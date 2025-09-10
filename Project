@@ -1,0 +1,11 @@
+Assignment1_Portfolio/
+├─ index.html
+├─ projects.html
+├─ contact.html
+├─ css/
+│  └─ styles.css
+├─ assets/
+│  ├─ profile.jpg        <-- your profile image
+│  ├─ intro.mp4          <-- intro or demo video
+│  └─ bg-music.mp3       <-- audio clip
+└─ README.txt

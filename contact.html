@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio • Contact</title>
+  <link rel="stylesheet" href="/output.css"/>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-gradient-to-br from-black via-gray-900 to-black text-gray-100">
+
+ 
+  <header class="bg-gray-900 shadow sticky top-0 z-40">
+    <nav class="container mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-semibold text-indigo-400">My Portfolio</a>
+      <div class="flex gap-6 items-center">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="text-indigo-400 underline">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container mx-auto px-4 py-10">
+  <h1 class="text-3xl font-bold mb-6 text-indigo-400 text-center">Contact Me</h1>
+
+  <section class="bg-gray-900 rounded-lg p-6 shadow max-w-2xl mx-auto">
+    <form id="contactForm" action="#" method="post" class="space-y-4">
+        <div>
+          <label for="name" class="block font-medium text-gray-200">Name</label>
+          <input id="name" name="name" type="text" required
+                 class="mt-1 block w-full border rounded px-3 py-2 bg-black border-gray-700 text-gray-100 focus:ring-2 focus:ring-indigo-400" />
+        </div>
+
+        <div>
+          <label for="email" class="block font-medium text-gray-200">Email</label>
+          <input id="email" name="email" type="email" required
+                 class="mt-1 block w-full border rounded px-3 py-2 bg-black border-gray-700 text-gray-100 focus:ring-2 focus:ring-indigo-400" />
+        </div>
+
+        <div>
+          <label for="message" class="block font-medium text-gray-200">Message</label>
+          <textarea id="message" name="message" rows="5" required
+                    class="mt-1 block w-full border rounded px-3 py-2 bg-black border-gray-700 text-gray-100 focus:ring-2 focus:ring-indigo-400"></textarea>
+        </div>
+
+        <div class="flex justify-between">
+          <button type="submit" class="btn-primary">Submit</button>
+          <button type="reset" class="btn-outline">Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+
+  <footer class="bg-gray-900 border-t border-gray-700">
+    <div class="container mx-auto px-4 py-6 text-center text-sm text-gray-400">
+      © 2025 Ankita • Built with HTML, Tailwind, and CSS.
+    </div>
+  </footer>
+</body>
+</html>

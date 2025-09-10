@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio • Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-gradient-to-br from-black via-gray-900 to-black text-gray-100">
+
+  
+  <header class="bg-gray-900 shadow sticky top-0 z-40">
+    <nav class="container mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-semibold text-indigo-400">My Portfolio</a>
+      <div class="flex gap-6 items-center">
+        <a href="index.html" class="text-indigo-400 underline">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  
+  <main class="container mx-auto px-4 py-10 space-y-10">
+  
+    <section class="bg-gray-900 rounded-2xl shadow-lg p-8 animate-section">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+        <div class="flex justify-center">
+          <img src="ankita.jpg" alt="Ankita Profile picture"
+          class="w-44 h-44 object-cover rounded-full shadow-xl border-4 border-indigo-500" />
+        </div>
+        <div class="md:col-span-2">
+          <h1 class="text-4xl font-bold mb-3 text-indigo-400">Hi, I'm Ankita</h1>
+          <p class="mb-6 text-gray-300">I design and build responsive, accessible user interfaces using HTML, CSS and Tailwind. I build responsive and massive user friendly websites!</p>
+          <div class="flex gap-4 flex-wrap">
+            <a href="projects.html" class="btn-primary">See my projects</a>
+            <a href="contact.html" class="btn-outline">Get in touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+  <section class="grid grid-cols-1 md:grid-cols-2 gap-6 animate-section">
+    <article class="p-6 bg-gray-900 rounded-lg shadow">
+      <h2 class="text-xl font-semibold mb-2 text-blue-400">Skills</h2>
+      <ol class="list-decimal ml-5 space-y-1 text-gray-300">
+        <li>HTML5 & Semantic Markup</li>
+        <li>CSS3 (Flexbox, Grid) & Responsive Design</li>
+        <li>Tailwind CSS</li>
+        <li>Basic JavaScript</li>
+      </ol>
+    </article>
+    <aside class="p-6 bg-gray-900 rounded-lg shadow">
+      <h2 class="text-xl font-semibold mb-2 text-blue-400">Tools</h2>
+      <ul class="list-disc ml-5 space-y-1 text-gray-300">
+        <li>VS Code</li>
+        <li>Git & GitHub</li>
+        <li>Figma</li>
+        <li>Live Server</li>
+        <li>Java Scrript</li>
+      </ul>
+    </aside>
+  </section>
+
+  
+  <section class="bg-gray-900 rounded-lg p-6 shadow animate-section text-center">
+    <h2 class="text-xl font-semibold mb-2 text-blue-400">Intro / Demo</h2>
+    <video controls class="w-2/3 mx-auto rounded" src="Website Launch Announcement.mp4"></video>
+  </section>
+
+
+  
+  <section class="bg-gray-900 rounded-lg p-6 shadow animate-section text-center">
+    <h3 class="font-semibold text-blue-400">Background Audio</h3>
+    <audio controls src="Code Like Magic.mp3" class="mt-3 w-2/3 mx-auto"></audio>
+  </section>
+</main>
+
+  
+  <footer class="bg-gray-900 border-t border-gray-700">
+    <div class="container mx-auto px-4 py-6 text-center text-sm text-gray-400">
+    © 2025 Ankita • Built with HTML, Tailwind, and CSS.
+    </div>
+  </footer>
+</body>
+</html>

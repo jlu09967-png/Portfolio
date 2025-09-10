@@ -1,0 +1,48 @@
+.btn-primary {
+  background: #6366f1; 
+  color: white;
+  padding: .5rem 1rem;
+  border-radius: .375rem;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+.btn-primary:hover {
+  background: #4f46e5;
+  transform: translateY(-2px);
+}
+
+
+@keyframes fadeInUp {
+from { opacity: 0; transform: translateY(10px); }
+to { opacity: 1; transform: translateY(0); }
+}
+
+
+.animate-section {
+animation: fadeInUp 0.8s ease both;
+}
+
+
+.btn-outline {
+  border: 1px solid #6366f1;
+  color: #6366f1;
+  padding: .5rem 1rem;
+  border-radius: .375rem;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+.btn-outline:hover {
+  background: #6366f1;
+  color: white;
+}
+
+
+table th, table td {
+  padding: 0.5rem 0.75rem;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.container > section { animation: fadeInUp 0.5s ease both; }
